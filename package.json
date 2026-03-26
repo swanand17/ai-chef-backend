@@ -1,0 +1,22 @@
+{
+  "name": "ai-chef-backend",
+  "version": "1.0.0",
+  "description": "backend for ai-chef application made in react",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ai-chef-backend-repo"
+  },
+  "author": "Swanand Kolekar",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.15",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
